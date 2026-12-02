@@ -39,10 +39,10 @@ Choose the mode per region. A hero illustration, product photo, or game view can
 
 ## Run it
 
-1. **Inspect.** Locate the render files and review supplied art, branding, UI copy, and the intended audience. Render the current page if possible. Use official sources when researching the character's public art or colors. Use third-party art only when its use is authorized.
+1. **Inspect.** Locate the render files and review supplied art, branding, UI copy, and the intended audience. For a redesign, render the current site when possible and identify the details that make it recognizable, including recurring ornaments and distinctive interactions. Carry those details into the redesign unless the brief gives a reason to change them. Use official sources when researching the character's public art or colors. Use third-party art only when its use is authorized.
 2. **Set the direction.** Briefly describe the product and audience, the character or product personality, the dialect and world, the focal point in each region, the palette and atmosphere, the shapes, the type, and what moves. Ask up to three questions only when the answers would materially change the design, each with a suggested default. Show the direction before editing and wait for confirmation. If the user has already asked you to proceed or says おまかせ, continue and record your assumptions.
 3. **Build.** Establish shape and spacing, then color and type, then copy, icons and motifs, and finally motion. Consult [tokens](references/tokens.md) for implementation values. Read only the reference sections relevant to the current decisions.
-4. **Render and review.** Check the layout at narrow and wide widths, including the functional screens below the hero. Report the direction and material changes, and identify invented characters or placeholder assets. Keep the direction as a comment in the main file.
+4. **Render and review.** Check the layout at narrow and wide widths, including the functional screens below the hero. Check every join between different fills and verify the visual details and interactions identified during inspection. Report the direction and material changes, and identify invented characters or placeholder assets. Keep the direction as a comment in the main file.
 
 ## What to check in the render
 
