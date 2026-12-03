@@ -84,6 +84,7 @@ body { background: #EEF8FC; }
 ```
 
 - Check the area ratio at thumbnail size. If the partner hues dominate, the character's color is lost.
+- When the character already wears vivid colors, let selected areas of the gradient be richer. Sample the stronger hues from the artwork, give each a clear area, and keep light passages between them. Place the more saturated color toward the edges or below the figure, with quieter light behind the face and logotype. Check the actual crop on mobile and desktop.
 - Sparkles: a few tiny white dots or four-point stars on top, at low density. Not a polka-dot wallpaper.
 - Accents in the same foil: glossy bubbles, balloons, curled ribbons and stars, used in a few places around the edges.
 - Display lettering (the logo, a big title) may use the same iridescent foil, with a white sticker edge so it stays readable. Body text stays solid.

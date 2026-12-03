@@ -73,7 +73,8 @@ Any one of these can be right for a specific world, like the ポップ dialect o
 
 ## Template structure
 
-- A site-name header bar at the top left on a page about one character or person, added out of habit. The star's name in the hero is the title. Navigation, if needed at all, is a small floating menu or a corner tab.
+- A site-name header added out of habit to a standalone character profile. Let the star’s name title the page and keep the profile’s navigation compact. On a multi-page site, give shared navigation the space it needs to connect the pages.
+- A hero with invented prompts such as 「ほめにいく」, extra section links, or a counter added to manufacture a reason to click. Keep the character's words as content, and give controls a genuine purpose in the brief.
 - Hard, straight edges between alternating white and tinted section bands. Let spacing group content on a shared background and add a curved seam where fills change.
 - Identical rounded boxes around unrelated content. Let text sit on the page and use asymmetric fills where a shape adds to the composition.
 - A section title repeated as large background text. Let one visible `h2` carry the section and add smaller text only when it tells the reader something useful.

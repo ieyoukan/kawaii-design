@@ -115,7 +115,7 @@ A speech bubble says "this person is talking". Its tail must point at the speake
 
 ## Illustration-led layouts
 
-When there is a strong illustration, the layout serves it. Pick one:
+Compose the first screen as one artwork. Place the illustration and lettering where the background gives each room to read. A character's name and an essential line can complete a hero. Set any required navigation or action on a quiet edge. Pick a composition:
 
 1. **Full bleed.** The illustration fills the first screen edge to edge. The logo and one line of text sit in a calm area of the picture. Navigation is a small tab or icon in a corner. Nothing else is in the hero.
 2. **Bleeding out of the frame.** The character sits inside a rounded panel but breaks out of it: the head above the top edge, or the body cut off at the bottom edge. Breaking the frame is what makes it feel alive.
@@ -203,6 +203,6 @@ Choose treatments that fit the composition and repeat the ones that connect rela
 - **Background lettering on request**: for 「見出しを背景に重ねる」, 「作品の背面に大きな文字」, or giant outlined headings behind the artwork, use the actual `h2` as a large outlined layer across much of the section width. Put a foreground illustration, image or gallery partly over its lower or trailing edge so the layers visibly intersect. Start with a thin outline in a muted tint of the text color, and keep enough of each character visible to read. If the title draws the eye first, soften the tint or thin the stroke before reducing the scale. Check legibility and layering on mobile.
 - **A large title with a small companion**: use a quieter line only when it adds information. For example, 「紙もの」 can sit above 「便箋とメモ帳」 to name what the section contains. Keep only the title in the `h2`. If the companion is a useful reading of a kanji term, use `<ruby>` with `<rt>` to keep the term and its reading together.
 - **A sticker title**: the display face with a thick outline in the background color and a soft offset shadow in the star's dark tint, so the title looks cut out and stuck on.
-- **A custom SVG logotype** for the star's name when the page is about one character. Build the letters from circles and rounded strokes. This is the strongest option and worth the time on a personal page.
+- **A custom SVG logotype** can fit a character-led page where the name carries the identity. See [name logos](name-logos.md) for a lettering draft, recoloring, or a brief for a designer.
 
 If a heading carries the page's decorative animation, move one heading as a unit on entry. See [Motion](tokens.md#motion).

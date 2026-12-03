@@ -101,6 +101,8 @@ Claude Code では `/kawaii-design` に続けてやりたいことを書きま�
 
 最初に素材やブランドの色を調べて、方向性 (Direction) を提案してから編集に入ります。「おまかせ」と言えば、確認せずに最後まで作ります。
 
+キャラクターの名前が主役で、既存ロゴがないページでは、初稿を見せたあとにネームロゴも提案できます。希望に応じて、文字やモチーフごとに配色を編集できるSVGのラフや、デザイナーに渡す制作メモを作ります。SVGのラフは早い段階で画像にして、修正のたびに見比べられるようにします。
+
 ## 何をするか
 
 - **調べる**: 画面やリポジトリにある素材、ブランドの色やフォント、本人の公式サイトなどを先に確認します。分からないことだけを最大 3 問で聞きます。
@@ -148,6 +150,7 @@ cd examples && python3 -m http.server
 | [anti-patterns.md](skills/kawaii-design/references/anti-patterns.md) | 主役を食う装飾、cute slop、小さい文字、AI っぽい締め、偽物の可愛さ |
 | [tokens.md](skills/kawaii-design/references/tokens.md) | 角丸、余白、色、フォント、アイコン、モーションの初期値 |
 | [shapes-and-patterns.md](skills/kawaii-design/references/shapes-and-patterns.md) | 丸・角丸・有機的な曲線の選び方、イラストの見せ方、セクションの区切り、柄 |
+| [name-logos.md](skills/kawaii-design/references/name-logos.md) | キャラクターのネームロゴ、配色を編集できるSVG、文字内のテクスチャ、デザイナーへの制作メモ |
 | [backgrounds-and-images.md](skills/kawaii-design/references/backgrounds-and-images.md) | シンプル・透明感・ゆめかわの背景、主役の画像と影の仕上げ |
 | [liquid-glass.md](skills/kawaii-design/references/liquid-glass.md) | Liquid Glass の色、縁の屈折、ラメの使い方 |
 | [kawaii-glass.js](skills/kawaii-design/references/kawaii-glass.js) | 依存なしの小さなスクリプト。ガラスの縁の屈折と色を付ける。屈折は Chromium だけで、ほかのブラウザではすりガラスになる |
