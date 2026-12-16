@@ -23,7 +23,7 @@ Radius scales with size. Small things can be very round, large things stay gentl
 
 **Borders**: none by default. Separate surfaces by value and tint. Use an outline where a control needs it, to match an illustration's line art, or to trace a [content-shaped edge](shapes-and-patterns.md#content-shaped-frames-and-edges).
 
-**Buttons**: pick a style that comes from the world, not a default:
+**Buttons**: when a separate visible control serves a task, pick a style that comes from the world:
 
 - Flat pill in the star's main color with white text (most character and illustrator sites).
 - A white or translucent pill on a tinted or patterned background.
@@ -99,7 +99,7 @@ Display type can be the main decoration of the page. Give a short section headin
 
 ## Motion
 
-Include one decorative animation per page or app view in normal motion mode. Pick one target and one effect. A heading can settle once as a whole, the hero illustration can arrive once, or one quiet ambient detail can move. If the main title moves, keep section titles, images, waves, and patterns static.
+Use one automatic entrance or ambient animation per page or app view by default. Pick one target and one effect. A heading can settle once as a whole, the hero illustration can arrive once, or one quiet ambient detail can move. Motion triggered by an interaction has its own role and keeps working alongside the automatic effect.
 
 ```css
 --ease-poyon: cubic-bezier(0.34, 1.56, 0.64, 1);   /* small overshoot */
@@ -114,6 +114,7 @@ Include one decorative animation per page or app view in normal motion mode. Pic
 ### Interaction feedback
 
 - Keep immediate focus, pressed, validation, and success states. A short transition can clarify a state change.
+- Keep the stages that give an existing interaction its character. For a photo card, preserve the outgoing fall and the next card's arrival when simplifying the layout. Load the next image near the viewport and give a prompt visual response if it is still loading.
 - If a pose or expression change is an intended interaction, respond to tap or keyboard activation. For hover support, check the input type so a mouse click after hover does not toggle the pose twice.
 
 ### Idle

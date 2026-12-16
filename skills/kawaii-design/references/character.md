@@ -12,7 +12,7 @@ Collect this from the art, the official profile, the character's own words and t
 | --- | --- | --- |
 | **Apparent age** | Proportions (head-to-body ratio, eye size), outfit, self-introduction, stated age | 幼い (child-like, chibi), 少女 (teen), 大人 (grown-up) |
 | **Temperament** | Expression, pose, how they talk | 元気, おっとり, 眠たげ, クール, ダウナー, 照れ屋, 上品, いたずら好き |
-| **Voice** | Their own text: first person, sentence endings, kana ratio, symbols | 「〜だよ！」, 「〜です。」, 「…ねむい」, many ひらがな, few exclamation marks |
+| **Voice** | Their own text: first person, sentence endings, kana ratio, symbols | 「〜だよ」, 「〜です」, 「ねむい」, many ひらがな, occasional exclamation marks |
 | **Signature details** | Accessories, colors, motifs on the character | cat ears, a moon hairpin, a bell, ribbons, a frilled apron |
 
 Design for the character's fans. Don't tone the character down for a general audience. Everything, including headings, labels and decoration, follows the character.
@@ -47,9 +47,9 @@ Characters usually mix two temperaments (眠たげ + 照れ屋, クール + 元�
 
 ### Voice
 
-- Write UI labels and headings in the character's voice: if they say 「すきなもの」, don't title the section 「好きなもの」 or "Favorites".
-- Match the kana ratio of their own text. A character who writes in hiragana gets hiragana labels. A character who writes normally gets normal kanji.
-- Quote their own words exactly. Don't invent catchphrases for a real character.
+- **Sentence endings.** Finish descriptions, messages, and newly written Japanese dialogue with a natural predicate. Use an ending that fits the voice, such as 「絵を描くのがすきだよ」 or 「新しい作品を公開しました」. Avoid 体言止め in prose. Keep names, headings such as 「すきなもの」, and short UI labels in the form that serves their role.
+- **Punctuation.** Leave off a final 「。」 when a short line stands on its own and the meaning is clear. Split longer text into shorter sentences or lines at natural breaks. Keep punctuation where it clarifies how a sentence should be read. Let exclamation marks follow the character's actual tone.
+- **Dialogue.** Match the character's first person, level of formality, and kana ratio. Prefer a [speech bubble](shapes-and-patterns.md#speech-bubbles) when a useful line can be heard as the character speaking. For an existing person or character, use supplied, published, or approved words and preserve quotations verbatim, including their punctuation. Write new dialogue for original characters or when the user authorizes it.
 
 ## Combining age with a dialect
 

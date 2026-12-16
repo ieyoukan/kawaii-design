@@ -107,11 +107,11 @@ After a Star hero, the sections below (photos, timeline, profile, links) tend to
 
 ## Speech bubbles
 
-A speech bubble says "this person is talking". Its tail must point at the speaker.
+A speech bubble gives a useful [line of dialogue](character.md#voice) a visible speaker. Choose an existing message or quote that belongs in the composition.
 
-- Place the bubble next to the character's image, with the tail aimed at the face or mouth area. If the layout separates the quote from the character, either move the quote next to the character or drop the tail.
-- When the speaker isn't visible near the quote, put a small round face icon of the speaker at the tail.
-- Re-check the tail's direction on mobile, where the layout reflows.
+- Place the bubble near the character and aim its tail toward their face. Keep the text and tail clear of the face and any controls.
+- Use a small portrait near the tail when the character is elsewhere on the page. A quote with a clear attribution can sit in regular text if the composition has no room for a speaker and bubble together.
+- Keep the dialogue as selectable text. On mobile, check the reading order, the direction of the tail, and the clearance around the speaker.
 
 ## Illustration-led layouts
 

@@ -58,10 +58,9 @@ For an SVG served as an HTML `<img>`, embed the optimized raster as a data URI w
 
 ## Review and show the draft
 
-1. Read the monochrome silhouette at the smallest intended size. Check each changed character against its neighbors for weight, joins, and negative space.
-2. Look at the full-color mark beside the avatar on the real background. Check which areas of the outfit the palette recalls, where the pattern begins to disappear, and whether the accessories still read as part of the intended stroke.
-3. Open the exported SVG in its final use and confirm that the embedded texture loads, the holes and border stay clear, and the mark has enough clearance at both widths. Check any other background specified in the brief.
-4. Put the preview image or a direct preview link first when sharing a draft. Show the full mark at its intended size. Add a close view when a particular join or motif needs feedback.
+1. Share a rendered image or direct preview link as soon as the lettering is readable, before embedding the draft in the page. A standalone SVG render or a small mockup keeps this quick. Show the full mark at its intended size and add a close view when a join or motif needs feedback.
+2. For each requested change, check the edited character and its neighbors for weight, joins, and negative space. Share the revised image promptly so the user can review the next pass.
+3. Once the user chooses a draft or asks to place it, view it beside the avatar on the actual background. Check the palette against the outfit, confirm that the embedded texture loads, and review the holes, border, and clearance at narrow and wide widths. Include any other background specified in the brief.
 
 ## Brief for a human designer
 
