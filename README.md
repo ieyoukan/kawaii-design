@@ -1,53 +1,53 @@
 # kawaii-design
 
-UIそのものに可愛さを持たせるが、キャラクターや作品などのコンテンツがあるときは、UIはそれを引き立てる脇役に回る。
+Give UI itself cuteness, but when there are characters or works as content, UI plays a supporting role that makes them shine.
 
-kawaii-design は Claude Code、Codex などで使える Skill です。英語の「cute」ではなく、日本語の「かわいい」(親しみ・愛着・守ってあげたい気持ち) を UI に落とし込みます。パステルのグラデーションと ✨ で埋めた「それっぽい可愛さ」ではなく、主役のキャラクターやイラスト、商品から方向性を決めて、画面を組み立てます。
+kawaii-design is a Skill for Claude Code, Codex, and other agents. It turns the Japanese idea of「かわいい」(familiarity, affection, the urge to protect) into UI — design driven by the main character, illustration, or product, with the screen built around them. It avoids the "cute slop" of pastel gradients and ✨.
 
-### キャラクターがいるとき
+### When there's a character
 
-![Skill なしと kawaii-design ありの比較。同じ立ち絵とプロフィールで作った、ようかんの紹介ページ](docs/compare-character.webp)
+![Comparison: without Skill vs with kawaii-design. Same character art and profile, made into a yokan introduction page](docs/compare-character.webp)
 
-同じ立ち絵とプロフィールを渡して「かわいい紹介ページを作って」と頼んだもの。Skill なしだと、立ち絵が小さく枠の中に収まり、月や鈴などの飾りが周りを囲みます。kawaii-design では、立ち絵を画面の高さいっぱいに置いて枠の外に出し、影と縁で背景から浮かせます。主役のキャラクターが一番目立つ作りです。
+Given the same character art and profile with "make a cute introduction page," without the Skill the character art is small inside a frame with decorations like moon and bells around it. With kawaii-design, the character art fills the screen height and breaks out of the frame, floating above the background with shadows and borders. The main character stands out most.
 
-### ゆめかわいい SNS
+### Yumekawaii SNS
 
-![Skill なしと kawaii-design ありの比較。同じ「ゆめかわいい Twitter みたいな SNS」という依頼で作った画面](docs/compare-sns.webp)
+![Comparison: without Skill vs with kawaii-design. Same "yumekawaii Twitter-like SNS" request, resulting screens](docs/compare-sns.webp)
 
-同じ依頼文「ゆめかわいい、Twitter みたいな SNS のタイムライン画面を作って」で作ったもの。kawaii-design では、色をピンク・ラベンダー・水色の 3 色と白にそろえ、マーブル状のパステルの背景にすりガラスの UI を重ね、アバターや投稿の絵も同じ画風で描きます。
+The same request — "make a timeline screen for a yumekawaii, Twitter-like SNS" — produced: pink, lavender, light blue, and white; frosted-glass UI over a marbled pastel background; avatars and post images in the same style.
 
-どちらも、左は Skill なし、右は kawaii-design あり。違いは `SKILL.md` を渡したかどうかだけです。元のコードは [examples/compare/](examples/compare/) にあります。
+Left: without Skill. Right: with kawaii-design. The only difference is whether `SKILL.md` was included. Original code is in [examples/compare/](examples/compare/).
 
-### 指示でスタイルを変える
+### Change style with instructions
 
-![同じ Skill で作り分けた 4 つの SNS。シンプル、Liquid Glass、ラメ、ようかんの SNS](docs/styles-sns.webp)
+![4 timelines made with the same Skill. Simple, Liquid Glass, Glitter, Yokan SNS](docs/styles-sns.webp)
 
-同じ Skill に「シンプルに」「カラフルでつるっとした Liquid Glass で」「ラメ入りのガラスで」と一言足して作ったタイムライン画面です。Liquid Glass は、縁だけが後ろの景色を引き伸ばし、パレットの色に少し寄せる自作のガラスです。屈折は重いので、ナビやボタンなど数か所だけに使い、投稿はすりガラスにしています。ラメはメイク用品のラメのように、カードの縁から内側へ少しずつ消えていきます。投稿ボタンだけは、ラメをぎっしり詰めています。右下は、ようかんをキャラクターにした SNS。並べると一番かわいく見えるのはこれで、この Skill がキャラクター性を読むことを一番大事にしている理由でもあります。元のコードは [examples/sns/](examples/sns/) にあります。
+Timeline screens made by adding one phrase to the same Skill: "make it simple," "make it glossy Liquid Glass," "make it glitter glass." Liquid Glass is a custom glass where only the edge stretches the background and slightly picks up the palette color. Refraction is heavy, so it's used only in a few places like nav and buttons; posts are frosted glass. Glitter fades from the card edge inward like makeup glitter. The submit button is packed with glitter. Bottom right: SNS with yokan as a character — this looks cutest lined up, showing why this Skill prioritizes reading character. Original code is in [examples/sns/](examples/sns/).
 
-## インストール
+## Installation
 
-### Claude Code (おすすめ)
+### Claude Code (recommended)
 
-プラグインとして入れます。ターミナルで次を実行すると、すべてのプロジェクトで使えるようになります。
+Install as a plugin. To use it in all projects:
 
 ```bash
 claude plugin install kawaii-design --marketplace ieyoukan/kawaii-design
 ```
 
-古い Claude Code で `--marketplace` が使えない場合は、2 回に分けて実行します。
+If an older Claude Code doesn't support `--marketplace`, run in two steps:
 
 ```bash
 claude plugin marketplace add ieyoukan/kawaii-design
 claude plugin install kawaii-design@ieyoukan
 ```
 
-入れたら、Claude Code を新しく起動し直すか、開いているセッションで `/reload-plugins` を実行してください。
+After installation, restart Claude Code or run `/reload-plugins` in the open session.
 
 <details>
-<summary>1 つのプロジェクトだけで使う / チームで使う</summary>
+<summary>Single project only / team use</summary>
 
-- **このプロジェクトだけ**: Claude Code を起動するプロジェクトのルートフォルダで、インストールのコマンドに `--scope local` を付けて実行します。
-- **チーム全員で使う**: `--scope project` を付けて実行し、できた `.claude/settings.json` をコミットします。チームの各メンバーは、自分のプロジェクトのコピーで一度だけ次を実行します。
+- **This project only**: Run the install command with `--scope local` in the project root folder where you launch Claude Code.
+- **Team everyone**: Run with `--scope project` and commit the resulting `.claude/settings.json`. Each team member runs once in their own project copy:
 
   ```bash
   claude plugin marketplace add ieyoukan/kawaii-design
@@ -57,106 +57,117 @@ claude plugin install kawaii-design@ieyoukan
 </details>
 
 <details>
-<summary>アップデート・アンインストール</summary>
+<summary>Update / uninstall</summary>
 
-- アップデート: `claude plugin update kawaii-design@ieyoukan`。`/plugin` の Marketplaces で ieyoukan の自動アップデートをオンにすることもできます。
-- アンインストール: `claude plugin uninstall kawaii-design@ieyoukan`
+- Update: `claude plugin update kawaii-design@ieyoukan`. You can also turn on automatic updates for ieyoukan in the Marketplaces of `/plugin`.
+- Uninstall: `claude plugin uninstall kawaii-design@ieyoukan`
 
 </details>
 
 > [!NOTE]
-> 以前に `~/.claude/skills/kawaii-design` やプロジェクトの `.claude/skills/kawaii-design` へ手動でコピーやシンボリックリンクをしていた場合は、それを削除してください。残っていると、プラグイン版ではなく古いコピーが使われます。
+> If you previously copied or symlinked to `~/.claude/skills/kawaii-design` or the project's `.claude/skills/kawaii-design` manually, delete it. Otherwise the old copy will be used instead of the plugin version.
 
 ### Codex
 
-Codex に、このリポジトリから直接インストールしてもらいます。
+Install directly from this repository:
 
 ```
 $skill-installer install https://github.com/ieyoukan/kawaii-design/tree/main/skills/kawaii-design
 ```
 
-### そのほかのエージェント (手動でコピー)
+### Other agents (manual copy)
 
-`skills/kawaii-design` フォルダを、使っているエージェントの skills フォルダにコピーします。
+Copy the `skills/kawaii-design` folder to your agent's skills folder:
 
 ```bash
 git clone https://github.com/ieyoukan/kawaii-design
-# Claude Code (プラグインを使わない場合)
+# Claude Code (without plugin)
 mkdir -p ~/.claude/skills && cp -r kawaii-design/skills/kawaii-design ~/.claude/skills/
 # Codex
 mkdir -p ~/.agents/skills && cp -r kawaii-design/skills/kawaii-design ~/.agents/skills/
 ```
 
-1 つのプロジェクトだけで使うときは、そのプロジェクトの `.claude/skills/` や `.agents/skills/` にコピーします。
+For a single project only, copy into that project's `.claude/skills/` or `.agents/skills/`.
 
-## 使い方
+## Usage
 
-Claude Code では `/kawaii-design` に続けてやりたいことを書きます。ほかの Skill と名前がぶつかるときは `/kawaii-design:kawaii-design` です。Codex では `$kawaii-design` です。「可愛くして」「ゆるかわにして」のように普通に頼んでも、エージェントが自分で Skill を選びます。
+In Claude Code, write `/kawaii-design` followed by what you want to do. If another Skill has a name conflict, use `/kawaii-design:kawaii-design`. In Codex, use `$kawaii-design`. You can just say "make it cute" or "make it yuru-kawaii" and the agent picks the Skill itself.
 
 ```
-/kawaii-design このログイン画面を可愛くして
-/kawaii-design うちの VTuber の紹介ページを作って。立ち絵は assets/ にある
-/kawaii-design https://example.com の商品ページを、商品が主役になるように直して
+/kawaii-design make this login screen cute
+/kawaii-design make my VTuber's introduction page. character art is in assets/
+/kawaii-design make https://example.com product page with the product as the star
 ```
 
-最初に素材やブランドの色を調べて、方向性 (Direction) を提案してから編集に入ります。「おまかせ」と言えば、確認せずに最後まで作ります。
+It investigates materials and brand colors, proposes a direction (Direction), then edits. Say "おまかせ" (leave it to me) and it goes all the way without confirmation.
 
-キャラクターの名前が主役で、既存ロゴがないページでは、初稿を見せたあとにネームロゴも提案できます。希望に応じて、文字やモチーフごとに配色を編集できるSVGのラフや、デザイナーに渡す制作メモを作ります。SVGのラフは早い段階で画像にして、修正のたびに見比べられるようにします。
+On pages where the character's name is the star and there's no existing logo, it can propose a name logo after showing the first draft. Upon request, it creates editable SVG roughs colored per character or motif, and production memos for designers. SVG roughs are turned into images early so revisions can be compared.
 
-## 何をするか
+## What it does
 
-- **調べる**: 画面やリポジトリにある素材、ブランドの色やフォント、本人の公式サイトなどを先に確認します。分からないことだけを最大 3 問で聞きます。
-- **主役を決める**: 領域ごとに、主役のコンテンツがあるか (Star モード) ないか (Stage モード) を判定します。主役がいれば UI は一歩引き、いなければ UI 自体で可愛さを出します。
-- **方向性**: 方言 (ゆるかわ、ゆめかわ、ワントーン、ポップ、レトロ、大人かわいい)、世界観、形 (丸・角丸・有機的な曲線)、背景の空気感、書体と動きを決めます。
-- **組み立て**: 形、余白、色、書体、言葉、アイコン、モチーフ、動きの順に整えます。
-- **チェック**: 描画して確認し、主役が埋もれていないか、小さい文字や AI っぽい締めのセクションがないか、全部を同じ強さで可愛くしていないかを見直します。
+- **Investigate**: Check materials on screen or in the repo, brand colors and fonts, the person's official site, etc. Asks at most 3 questions about what's unclear.
+- **Decide the star**: Per region, judge whether there's star content (Star mode) or not (Stage mode). If there is, UI steps back; if not, the UI itself shows cuteness.
+- **Direction**: Decide dialect (yuru-kawaii, yumekawaii, one-tone, pop, retro, otona-kawaii), worldview, shape (round, round-corner, organic curve), background atmosphere, typeface, and motion.
+- **Assemble**: Arrange shape, whitespace, color, typeface, words, icons, motifs, and motion in that order.
+- **Check**: Render and verify — is the star buried, are there small texts or AI-like closing sections, is everything equally cute? Don't make everything claim attention.
 
-## 考え方
+## Philosophy
 
-1. **UI単体でも可愛い**: 色、角丸、余白、タイポグラフィ、アイコン、軽い装飾で、親しみと愛着を作る。
-2. **主役は状況によって変わる**: キャラクター、商品画像、作品、ゲーム画面があるなら、それが主役。
-3. **可愛さは土台として使う**: 何もない画面では UI の可愛さで魅力を作り、強いコンテンツがある画面では UI が一歩引いて支える。
+1. **Cute UI on its own**: Color, round corners, whitespace, typography, icons, light decoration create familiarity and affection.
+2. **The star changes by situation**: If there's a character, product image, work, or game screen, that's the star.
+3. **Cuteness as a foundation**: On empty screens, UI cuteness creates appeal. On screens with strong content, UI steps back and supports.
 
-> 空白を埋めるための装飾はOK。主役を食う装飾はNG。
->
-> 全部を同じ強さで可愛くしない。すべてが主張すると、結局どこも魅力的に見えなくなる。
+> Filling blank space with decoration is OK. Decoration that eats the star is NG.
 
-## サンプル
+## Samples
 
-どれも、この Skill だけを渡したエージェントに作らせたものです。各 HTML の先頭に、Skill の手順で決めた方向性 (Direction) をコメントで残しています。
+All made by an agent given only this Skill. Each HTML starts with a comment of the direction decided by the Skill.
 
-| サンプル | 内容 |
-| --- | --- |
-| [examples/youkan/](examples/youkan/) | 主役がいる例 (Star モード)。VRChat のアバターを主役にした紹介ページ。ワントーン、波の縁、文字ごとの登場アニメーション |
-| [examples/compare/](examples/compare/) | 上の比較画像の元。`character/` (ようかんの紹介ページ) と `sns/` (ゆめかわいい SNS) それぞれに、Skill なし (`without/`) とあり (`with/`) |
-| [examples/sns/](examples/sns/) | 指示ごとに作り分けた SNS。`simple/`、`liquid-glass/`、`glitter/` (ラメ)、`youkan/` (ようかんの SNS) |
-| [examples/styles/liquid-glass/](examples/styles/liquid-glass/) | ようかんの紹介ページを Liquid Glass で作ったもの。ガラスの縁の色の見本 |
+| Sample | Content |
+|---|---|
+| [examples/youkan/](examples/youkan/) | Star example (Star mode). Introduction page starring a VRChat avatar. One-tone, wave edges, per-character entrance animation |
+| [examples/compare/](examples/compare/) | Source of the comparison images above. `character/` (yokan introduction page) and `sns/` (yumekawaii SNS), each with without (`without/`) and with (`with/`) Skill |
+| [examples/sns/](examples/sns/) | SNS varied by instruction. `simple/`, `liquid-glass/`, `glitter/` (glitter), `youkan/` (yokan SNS) |
+| [examples/styles/liquid-glass/](examples/styles/liquid-glass/) | Yokan introduction page made with Liquid Glass. Glass edge color samples |
 
-`file://` ではフォントや一部の動きが読み込まれないことがあるので、ローカルサーバーで開いてください。
+Some fonts and motion may not load with `file://`, so open with a local server:
 
 ```bash
 cd examples && python3 -m http.server
-# http://localhost:8000/youkan/ を開く
+# Open http://localhost:8000/youkan/
 ```
 
-## 構成
+## Structure
 
-| ファイル | 内容 |
-| --- | --- |
-| [SKILL.md](skills/kawaii-design/SKILL.md) | 原則、Stage / Star モード、可愛さの予算、作業手順、チェックリスト |
-| [character.md](skills/kawaii-design/references/character.md) | キャラクター性の読み取り方。見た目の年齢 (幼い・少女・大人)、性格、口調から、文字・形・色・動きを決める |
-| [kawaii-vs-cute.md](skills/kawaii-design/references/kawaii-vs-cute.md) | 「kawaii」を具体的なデザイン判断に翻訳する方法 |
-| [dialects.md](skills/kawaii-design/references/dialects.md) | ゆるかわ、ゆめかわ、ワントーン、ポップ、レトロ、大人かわいい、ぶさかわ |
-| [anti-patterns.md](skills/kawaii-design/references/anti-patterns.md) | 主役を食う装飾、cute slop、小さい文字、AI っぽい締め、偽物の可愛さ |
-| [tokens.md](skills/kawaii-design/references/tokens.md) | 角丸、余白、色、フォント、アイコン、モーションの初期値 |
-| [shapes-and-patterns.md](skills/kawaii-design/references/shapes-and-patterns.md) | 丸・角丸・有機的な曲線の選び方、イラストの見せ方、セクションの区切り、柄 |
-| [name-logos.md](skills/kawaii-design/references/name-logos.md) | キャラクターのネームロゴ、配色を編集できるSVG、文字内のテクスチャ、デザイナーへの制作メモ |
-| [backgrounds-and-images.md](skills/kawaii-design/references/backgrounds-and-images.md) | シンプル・透明感・ゆめかわの背景、主役の画像と影の仕上げ |
-| [liquid-glass.md](skills/kawaii-design/references/liquid-glass.md) | Liquid Glass の色、縁の屈折、ラメの使い方 |
-| [kawaii-glass.js](skills/kawaii-design/references/kawaii-glass.js) | 依存なしの小さなスクリプト。ガラスの縁の屈折と色を付ける。屈折は Chromium だけで、ほかのブラウザではすりガラスになる |
-| [kawaii-glitter.js](skills/kawaii-design/references/kawaii-glitter.js) | 依存なしの小さなスクリプト。縁から内側へ消えるラメと、ぎっしり詰めたラメを付ける。動きはなし |
-| [refs.md](skills/kawaii-design/references/refs.md) | 実在のサイトから集めた手法 |
+| File | Content |
+|---|---|
+| [SKILL.md](skills/kawaii-design/SKILL.md) | Principles, Stage / Star mode, cuteness budget, work procedure, checklist |
+| [character.md](skills/kawaii-design/references/character.md) | How to read character. Apparent age (child-like, teen, grown-up), temperament, tone of voice — deciding text, shape, color, motion |
+| [kawaii-vs-cute.md](skills/kawaii-design/references/kawaii-vs-cute.md) | Translating "kawaii" into concrete design decisions |
+| [dialects.md](skills/kawaii-design/references/dialects.md) | Yuru-kawaii, yumekawaii, one-tone, pop, retro, otona-kawaii, busa-kawaii |
+| [anti-patterns.md](skills/kawaii-design/references/anti-patterns.md) | Decoration that eats the star, cute slop, small text, AI-like closing, fake cuteness |
+| [tokens.md](skills/kawaii-design/references/tokens.md) | Defaults for round corners, whitespace, color, font, icons, motion |
+| [shapes-and-patterns.md](skills/kawaii-design/references/shapes-and-patterns.md) | Choosing round / round-corner / organic curves, illustrating, section dividers, patterns |
+| [name-logos.md](skills/kawaii-design/references/name-logos.md) | Character name logos, editable-color SVG roughs, texture in text, production memos for designers |
+| [backgrounds-and-images.md](skills/kawaii-design/references/backgrounds-and-images.md) | Simple / transparent / yumekawaii backgrounds, finishing main images and shadows |
+| [liquid-glass.md](skills/kawaii-design/references/liquid-glass.md) | Liquid Glass colors, edge refraction, glitter usage |
+| [kawaii-glass.js](skills/kawaii-design/references/kawaii-glass.js) | Small dependency-free script. Adds glass edge refraction and color. Refraction is Chromium-only; other browsers become frosted glass |
+| [kawaii-glitter.js](skills/kawaii-design/references/kawaii-glitter.js) | Small dependency-free script. Adds glitter fading from edge inward, and packed glitter. No motion |
+| [refs.md](skills/kawaii-design/references/refs.md) | Techniques gathered from real sites |
 
-## ライセンス
+## Companion skills
 
-[MIT](LICENSE)。自由に使って、改変して、配ってかまいません。ただし `examples/youkan/` と `examples/compare/character/assets/` の画像 (アバター、写真、商品画像)、`docs/compare-character.webp` と `docs/styles-sns.webp` に写っているアバターはそれぞれの権利者のもので、MIT の対象外です。
+kawaii-design bundles two companion skills as Git submodules. After cloning, initialize them so Codex and Claude can load them:
+
+```bash
+git submodule update --init --recursive
+```
+
+- **Japanese copy**: `skills/yomiyasu/` — [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) — refines AI-generated Japanese into natural Japanese.
+- **English copy**: `skills/humanizer/` — [blader/humanizer](https://github.com/blader/humanizer) — removes signs of AI-generated writing from English prose.
+
+Both are MIT licensed and not bundled in `git clone` until you run the submodule update above.
+
+## License
+
+[MIT](LICENSE). Free to use, modify, and distribute. However, images (avatars, photos, product images) in `examples/youkan/` and `examples/compare/character/assets/`, and avatars appearing in `docs/compare-character.webp` and `docs/styles-sns.webp`, belong to their respective rightsholders and are outside the MIT scope.
