@@ -1,0 +1,6 @@
+[submodule "skills/yomiyasu"]
+	path = skills/yomiyasu
+	url = https://github.com/nanaism/yomiyasu.git
+[submodule "skills/humanizer"]
+	path = skills/humanizer
+	url = https://github.com/blader/humanizer.git
